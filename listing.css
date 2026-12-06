@@ -1,0 +1,157 @@
+.listing-hero {
+    width: 100%;
+    padding: 55px 20px;
+    text-align: center;
+    background-color: #F3F8F4;
+}
+
+.listing-hero h1 {
+    color: #0F2A4A;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.listing-hero p {
+    color: #52616B;
+    font-size: 17px;
+}
+
+.filter-section {
+    width: 90%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #DDE8DF;
+    border-radius: 10px;
+}
+
+.filter-section h2 {
+    color: #0F2A4A;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.filter-container {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.filter-box {
+    width: 32%;
+}
+
+.filter-box label {
+    display: block;
+    color: #0F2A4A;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.filter-box select {
+    width: 100%;
+    height: 45px;
+    padding: 10px;
+    border: 1px solid #DDE8DF;
+    border-radius: 5px;
+    background-color: #F3F8F4;
+}
+
+.search-btn {
+    width: 25%;
+    height: 45px;
+    background-color: #1E7A3E;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.provider-section {
+    width: 90%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.provider-section h2 {
+    color: #0F2A4A;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.provider-para {
+    color: #52616B;
+    margin-bottom: 35px;
+}
+
+
+.provider-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.provider-card {
+    width: 31%;
+    background-color: #F3F8F4;
+    border: 1px solid #DDE8DF;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.provider-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+
+.provider-info {
+    padding: 18px;
+}
+
+.verified {
+    display: inline-block;
+    background-color: #D6FFD6;
+    color: #1E7A3E;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+}
+
+.provider-info h3 {
+    color: #0F2A4A;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.provider-info p {
+    color: #52616B;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.provider-info h4 {
+    color: #B77916;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.provider-info button {
+    width: 100%;
+    height: 42px;
+    background-color: #0F2A4A;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.provider-info button:hover {
+    background-color: #1E7A3E;
+}
+

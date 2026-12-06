@@ -1,0 +1,169 @@
+.booking-heading {
+    background-color: #0F2A4A;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.booking-heading h1 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.booking-heading p {
+    color: #d6ffd6;
+    font-size: 17px;
+}
+
+.summary {
+    width: 85%;
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.summary-card {
+    width: 25%;
+    background-color: #F3F8F4;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #DDE8DF;
+}
+
+.summary-card h2 {
+    color: #0F2A4A;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.summary-card p {
+    color: #52616B;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+.pending-box h2 {
+    color: #B7791F;
+}
+
+.confirmed-box h2 {
+    color: #1D5FA8;
+}
+
+.completed-box h2 {
+    color: #1E7A3E;
+}
+
+
+.bookings {
+    width: 85%;
+    margin: 50px auto;
+}
+
+.bookings > h2 {
+    color: #0F2A4A;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.booking-para {
+    color: #52616B;
+    margin-bottom: 30px;
+}
+
+.booking-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.booking-card {
+    width: 48%;
+    background-color: #F3F8F4;
+    padding: 22px;
+    border: 1px solid #DDE8DF;
+    border-radius: 12px;
+}
+
+.booking-card:hover {
+    border-color: #1E7A3E;
+}
+
+.booking-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.booking-top h3 {
+    color: #0F2A4A;
+    font-size: 21px;
+}
+
+.booking-card hr {
+    border: 1px solid #DDE8DF;
+    margin-bottom: 18px;
+}
+
+.booking-card p {
+    color: #52616B;
+    font-size: 15px;
+    margin-bottom: 13px;
+    line-height: 20px;
+}
+
+.booking-card b {
+    color: #0F2A4A;
+}
+
+
+.pending,
+.confirmed,
+.completed {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.pending {
+    background-color: #FFF0CC;
+    color: #946200;
+}
+
+.confirmed {
+    background-color: #DCEBFF;
+    color: #1D5FA8;
+}
+
+.completed {
+    background-color: #DDF3E3;
+    color: #1E7A3E;
+}
+
+
+.new-booking {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.new-booking a {
+    display: inline-block;
+    background-color: #1E7A3E;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.new-booking a:hover {
+    background-color: #0F2A4A;
+}

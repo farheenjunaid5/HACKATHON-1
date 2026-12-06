@@ -1,0 +1,159 @@
+.heading {
+    text-align: center;
+    background-color: #0F2A4A;
+    padding: 40px 15px;
+}
+
+.heading h1 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #d6ffd6;
+    font-size: 16px;
+}
+
+.profile {
+    width: 85%;
+    margin: 40px auto;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #F3F8F4;
+    border-radius: 15px;
+
+    
+    animation-name: slide;
+    animation-duration: 3s;
+    animation-delay: 0.1s;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(200PX);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0PX);
+        opacity: 1;
+    }
+}
+
+.profile-img {
+    width: 45%;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.profile-info {
+    width: 55%;
+}
+
+.verified {
+    background-color: #d6ffd6;
+    color: #1E7A3E;
+    padding: 8px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.profile-info h2 {
+    color: #0F2A4A;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.profile-info h3 {
+    color: #1E7A3E;
+    margin-bottom: 10px;
+}
+
+.profile-info h4 {
+    color: #B77916;
+    margin-bottom: 15px;
+}
+
+.details {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    line-height: 2;
+    color: #52616B;
+}
+
+.book-btn {
+    display: block;
+    background-color: #1E7A3E;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 13px;
+    margin-top: 15px;
+    border-radius: 7px;
+}
+
+.book-btn:hover {
+    background-color: #0F2A4A;
+}
+
+.about {
+    width: 85%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #F3F8F4;
+    border-radius: 10px;
+}
+
+.about h2 {
+    color: #0F2A4A;
+    margin-bottom: 12px;
+}
+
+.about p {
+    color: #52616B;
+    line-height: 25px;
+}
+
+.services {
+    width: 85%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.services h2 {
+    color: #0F2A4A;
+    margin-bottom: 25px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.service-card {
+    width: 33%;
+    padding: 25px 10px;
+    background-color: #F3F8F4;
+    border: 1px solid #DDE8DF;
+    border-radius: 10px;
+}
+
+.service-card h3 {
+    color: #1E7A3E;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #52616B;
+}
+

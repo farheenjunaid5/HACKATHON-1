@@ -1,0 +1,848 @@
+@media (max-width: 1024px) {
+
+    nav {
+        padding: 0 20px;
+    }
+
+    .left img {
+        width: 120px;
+    }
+
+    .middle a {
+        font-size: 1rem;
+        margin: 0 7px;
+    }
+
+    .btn1 {
+        width: 120px;
+        font-size: 0.9rem;
+    }
+
+    #HOME {
+        width: 98%;
+        height: 600px;
+    }
+
+    .hero1 {
+        width: 50%;
+        padding: 15px;
+    }
+
+    .hero1 h1 {
+        font-size: 3.5rem;
+    }
+
+    .hero1 h4 {
+        font-size: 1rem;
+    }
+
+    .hero2 {
+        width: 50%;
+    }
+
+    .hero2 img {
+        width: 100%;
+        height: 55vh;
+    }
+
+    .card-container {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 48%;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    nav {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 15px;
+        row-gap: 15px;
+    }
+
+    .left {
+        width: 40%;
+    }
+
+    .left img {
+        width: 110px;
+    }
+
+    .middle {
+        width: 100%;
+        order: 3;
+        text-align: center;
+    }
+
+    .middle a {
+        font-size: 0.9rem;
+        margin: 0 8px;
+        display: inline-block;
+    }
+
+    .right {
+        width: 60%;
+        height: auto;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    .btn1 {
+        width: 120px;
+        height: 42px;
+        margin-top: 0;
+    }
+
+    #HOME {
+        width: 95%;
+        height: auto;
+        flex-direction: column;
+        padding: 30px 0;
+    }
+
+    .hero1 {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .hero1 h1 {
+        font-size: 3rem;
+    }
+
+    .hero1 h4 {
+        font-size: 1rem;
+    }
+
+    .hero-search {
+        margin: 20px auto;
+    }
+
+    .hero2 {
+        width: 90%;
+        text-align: center;
+    }
+
+    .hero2 img {
+        width: 100%;
+        height: 400px;
+    }
+
+
+
+    marquee {
+        font-size: 1.4rem;
+    }
+
+
+    .services {
+        width: 92%;
+    }
+
+    .card-container {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 48%;
+    }
+
+    footer {
+        padding: 30px 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+
+    nav {
+        padding: 12px;
+    }
+
+    .left img {
+        width: 100px;
+    }
+
+    .middle a {
+        font-size: 0.8rem;
+        margin: 7px 5px;
+    }
+
+    .btn1 {
+        width: 105px;
+        height: 38px;
+        font-size: 0.8rem;
+    }
+
+    #HOME {
+        width: 95%;
+        padding: 20px 0;
+    }
+
+    .hero1 {
+        padding: 10px;
+    }
+
+    .hero1 h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero1 h4 {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .hero-search {
+        width: 100%;
+        gap: 5px;
+    }
+
+    .hero-search input {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .hero-search button {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .hero2 {
+        width: 100%;
+    }
+
+    .hero2 img {
+        width: 100%;
+        height: 300px;
+    }
+
+    marquee {
+        font-size: 1.1rem;
+        padding: 10px 0;
+    }
+
+
+    .services {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .services h2 {
+        font-size: 25px;
+    }
+
+    .para {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .card-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+
+    footer h2 {
+        font-size: 25px;
+    }
+
+    .footer-links a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+}
+
+@media (max-width: 375px) {
+
+
+    nav {
+        padding: 10px;
+    }
+
+    .left img {
+        width: 90px;
+    }
+
+    .middle a {
+        font-size: 0.75rem;
+        margin: 7px 4px;
+    }
+
+    .btn1 {
+        width: 95px;
+        height: 35px;
+        font-size: 0.75rem;
+    }
+
+
+    /* Hero Section */
+
+    .hero1 h1 {
+        font-size: 2rem;
+    }
+
+    .hero1 h4 {
+        font-size: 0.85rem;
+    }
+
+    .hero-search {
+        padding: 5px;
+    }
+
+    .hero-search input {
+        font-size: 12px;
+        padding: 7px;
+    }
+
+    .hero-search button {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+
+    .hero2 img {
+        height: 250px;
+    }
+
+    marquee {
+        font-size: 0.95rem;
+    }
+
+    .services h2 {
+        font-size: 22px;
+    }
+
+    .para {
+        font-size: 13px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .card img {
+        height: 160px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+
+    .card button {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    footer {
+        padding: 25px 12px;
+    }
+
+    .footer-links a {
+        font-size: 12px;
+        margin: 7px;
+    }
+
+    .copyright {
+        font-size: 12px;
+    }
+
+}
+
+/* _______________________________________________________________________________________home page done  */
+
+
+@media (max-width: 1024px) {
+
+    .provider-card {
+        width: 48%;
+    }
+
+    .filter-container {
+        gap: 12px;
+    }
+
+    .search-btn {
+        width: 28%;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .listing-hero h1 {
+        font-size: 30px;
+    }
+
+    .filter-container {
+        flex-wrap: wrap;
+    }
+
+    .filter-box {
+        width: 48%;
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+
+    .provider-card {
+        width: 48%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .listing-hero {
+        padding: 40px 15px;
+    }
+
+    .listing-hero h1 {
+        font-size: 25px;
+    }
+
+    .listing-hero p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .filter-section {
+        width: 92%;
+        padding: 18px;
+    }
+
+    .filter-section h2 {
+        font-size: 22px;
+    }
+
+    .filter-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-box {
+        width: 100%;
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+
+    .provider-section {
+        width: 92%;
+    }
+
+    .provider-section h2 {
+        font-size: 24px;
+    }
+
+    .provider-container {
+        flex-direction: column;
+    }
+
+    .provider-card {
+        width: 100%;
+    }
+
+    .provider-card img {
+        height: 200px;
+    }
+
+}
+
+@media (max-width: 375px) {
+
+    .listing-hero h1 {
+        font-size: 22px;
+    }
+
+    .listing-hero p {
+        font-size: 13px;
+    }
+
+    .filter-section h2 {
+        font-size: 20px;
+    }
+
+    .provider-section h2 {
+        font-size: 21px;
+    }
+
+    .provider-info {
+        padding: 15px;
+    }
+
+    .provider-info h3 {
+        font-size: 19px;
+    }
+
+}
+
+/* ___________________________________________________________________________________-profile sec strated  */
+
+@media (max-width: 1024px) {
+
+    .profile {
+        width: 92%;
+        gap: 20px;
+    }
+
+    .profile-img img {
+        height: 330px;
+    }
+
+    .profile-info h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .profile {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .profile-img {
+        width: 100%;
+    }
+
+    .profile-img img {
+        height: 350px;
+    }
+
+    .profile-info {
+        width: 100%;
+    }
+
+    .service-container {
+        flex-wrap: wrap;
+    }
+
+    .service-card {
+        width: 48%;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .heading h1 {
+        font-size: 27px;
+    }
+
+    .profile {
+        width: 92%;
+        padding: 15px;
+    }
+
+    .profile-img img {
+        height: 250px;
+    }
+
+    .profile-info h2 {
+        font-size: 25px;
+    }
+
+    .about,
+    .services {
+        width: 92%;
+    }
+
+    .service-container {
+        flex-direction: column;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 375px) {
+
+    .heading h1 {
+        font-size: 24px;
+    }
+
+    .profile-img img {
+        height: 220px;
+    }
+
+    .profile-info h2 {
+        font-size: 22px;
+    }
+
+    .details {
+        font-size: 13px;
+    }
+
+    .service-card h3 {
+        font-size: 16px;
+    }
+
+}
+/* _________________________________________________________________________________________form page  */
+@media (max-width: 1024px) {
+
+    .booking-section {
+        width: 92%;
+        gap: 20px;
+    }
+
+    .form-box {
+        width: 60%;
+        padding: 20px;
+    }
+
+    .booking-info {
+        width: 40%;
+        padding: 18px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .booking-section {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .form-box {
+        width: 100%;
+    }
+
+    .booking-info {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .form-heading {
+        padding: 35px 10px;
+    }
+
+    .form-heading h1 {
+        font-size: 28px;
+    }
+
+    .form-heading p {
+        font-size: 14px;
+    }
+
+    .booking-section {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .form-box {
+        padding: 17px;
+    }
+
+    .form-box h2 {
+        font-size: 23px;
+    }
+
+    .date-time {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .date-time div {
+        width: 100%;
+    }
+
+    .booking-info {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 375px) {
+
+    .form-heading h1 {
+        font-size: 25px;
+    }
+
+    .form-box {
+        padding: 13px;
+    }
+
+    form input,
+    form select,
+    form textarea {
+        font-size: 14px;
+        padding: 11px;
+    }
+
+    .booking-info h2 {
+        font-size: 22px;
+    }
+
+    .info h3 {
+        font-size: 15px;
+    }
+
+}
+
+/* ______________________________________________________________________________________booking page  */
+
+@media (max-width: 1024px) {
+
+    .summary,
+    .bookings {
+        width: 92%;
+    }
+
+    .summary {
+        gap: 12px;
+    }
+
+    .booking-card {
+        width: 48%;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .summary {
+        flex-wrap: wrap;
+    }
+
+    .summary-card {
+        width: 48%;
+    }
+
+    .booking-container {
+        gap: 15px;
+    }
+
+    .booking-card {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .booking-heading {
+        padding: 35px 10px;
+    }
+
+    .booking-heading h1 {
+        font-size: 30px;
+    }
+
+    .booking-heading p {
+        font-size: 14px;
+    }
+
+    .summary {
+        width: 92%;
+        margin: 25px auto;
+        gap: 12px;
+    }
+
+    .summary-card {
+        width: 47%;
+        padding: 20px 10px;
+    }
+
+    .summary-card h2 {
+        font-size: 27px;
+    }
+
+    .summary-card p {
+        font-size: 14px;
+    }
+
+    .bookings {
+        width: 92%;
+    }
+
+    .bookings > h2 {
+        font-size: 25px;
+    }
+
+    .booking-card {
+        padding: 17px;
+    }
+
+    .booking-top h3 {
+        font-size: 18px;
+    }
+
+    .booking-card p {
+        font-size: 14px;
+    }
+
+    .new-booking a {
+        font-size: 15px;
+        padding: 13px 22px;
+    }
+
+}
+
+@media (max-width: 375px) {
+
+    .booking-heading h1 {
+        font-size: 26px;
+    }
+
+    .summary-card {
+        padding: 17px 8px;
+    }
+
+    .summary-card h2 {
+        font-size: 24px;
+    }
+
+    .summary-card p {
+        font-size: 12px;
+    }
+
+    .booking-card {
+        padding: 14px;
+    }
+
+    .booking-top {
+        flex-wrap: wrap;
+    }
+
+    .booking-top h3 {
+        font-size: 17px;
+    }
+
+    .pending,
+    .confirmed,
+    .completed {
+        font-size: 11px;
+        padding: 6px 9px;
+    }
+
+}
